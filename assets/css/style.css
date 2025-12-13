@@ -8,6 +8,12 @@ body {
   margin: 0 auto;
 }
 
+@media screen and (max-width: 1024px) {
+  .inner {
+    width: 86%;
+  }
+}
+
 /* ヘッダー部分 */
 header {
   width: 100%;
@@ -30,6 +36,13 @@ header {
 .header-title > img {
   width: 100%;
 }
+
+@media screen and (max-width: 1024px) {
+  .header-inner {
+    width: auto;
+    margin: 0 10px;
+  }
+}
 /* ヘッダー部分 */
 
 /* メインビジュアル部分 */
@@ -41,6 +54,12 @@ header {
 .mainvisual > img {
   width: 100%;
   aspect-ratio: 16 / 9;
+}
+
+@media screen and (max-width: 1024px) {
+  .mainvisual {
+    width: 96%;
+  }
 }
 /* メインビジュアル部分 */
 
@@ -74,6 +93,12 @@ header {
 }
 .ci-item:last-child {
   margin: 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .container-index {
+    width: 100%;
+  }
 }
 /* index部分 */
 
@@ -136,6 +161,21 @@ dd {
   text-decoration-thickness: 2px;
   color: #000;
 }
+
+@media screen and (max-width: 1024px) {
+  .con-wrapper {
+    display: block;
+    width: 100%;
+  }
+  .wr-img {
+    width: 100%;
+    height: auto;
+    margin: 0 0 25px;
+  }
+.wr-info {
+  width: 100%;
+  margin: 0;
+}
 /* detail部分 */
 
 /* フッター部分 */
@@ -144,9 +184,15 @@ footer {
   padding: 15px 0;
 }
 .footer-text {
-  width: 600px;
+  width: 60%;
   font-size: 10px;
   font-weight: 300;
   margin: 0 auto;
+}
+
+@media screen and (max-width: 1024px) {
+  .footer-text {
+    width: 86%;
+  }
 }
 /* フッター部分 */
